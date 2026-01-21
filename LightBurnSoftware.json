@@ -1,0 +1,58 @@
+{
+    "LightBurnSoftware": {
+        "guid": "4NDcyOGZlN",
+        "manifest": [
+            {
+                "action": "import-settings",
+                "filename": "settings.lbprefs",
+                "group": "Application",
+                "icon": "filetype:preferences",
+                "link-checked": true,
+                "link-filename": null,
+                "name": "Settings",
+                "size": 19164,
+                "source": "settings.lbprefs"
+            },
+            {
+                "action": "import-materialtestpresets",
+                "filename": "material_test_presets.lbmt",
+                "group": "Application",
+                "icon": "filetype:materialtest-presets",
+                "link-checked": true,
+                "link-filename": null,
+                "modified": null,
+                "name": "Material Test Presets",
+                "size": 10603,
+                "source": "material_test_presets.lbmt"
+            },
+            {
+                "action": "import-device",
+                "filename": "YwOGM4Yjhh.lbdev",
+                "group": "Devices",
+                "icon": "protocol:GRBL",
+                "link-checked": true,
+                "link-filename": "main material library.clb",
+                "link-name": "main material library",
+                "name": "CR-Laser Falcon Network",
+                "size": 4911,
+                "source": "YwOGM4Yjhh.lbdev"
+            },
+            {
+                "action": "import-cutlib",
+                "filename": "main material library.clb",
+                "group": "Material Libraries",
+                "icon": "filetype:material-library",
+                "link-checked": true,
+                "link-filename": null,
+                "modified": null,
+                "name": "main material library",
+                "size": 6354,
+                "source": "main material library.clb"
+            }
+        ],
+        "version": {
+            "Bundle": "1.0",
+            "LightBurn": "2.0.05"
+        }
+    }
+}
